@@ -1,4 +1,4 @@
-document.getElementById("button").addEventListener("click", function(event){
+document.getElementById("button").addEventListener("click", function(){
 
     let usuario = document.getElementById("usuario").value.trim();
     let contrasenia = document.getElementById("contraseña").value;
